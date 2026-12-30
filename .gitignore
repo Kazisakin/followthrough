@@ -1,0 +1,19 @@
+# secrets: never commit these
+.env
+.env.*
+!.env.example
+
+# generated
+node_modules/
+dist/
+coverage/
+.cache/
+.data/
+playwright-report/
+test-results/
+
+# system
+.DS_Store
+
+# organiser files
+Project 1*
